@@ -212,3 +212,81 @@ main {padding:32px clamp(20px,4vw,64px);max-width:1450px;}
 .study-library-banner{display:flex;gap:12px;align-items:center;background:#eef8f2;border-color:#c9ead7;color:#216a4b}.study-library-banner span{color:var(--muted);font-size:13px}.study-review{border-left:4px solid #7a69d9}.study-review details{border-top:1px solid var(--line);padding:10px 0}.study-review summary{cursor:pointer;font-weight:650}.study-review details p{margin:8px 0 0;color:var(--muted);line-height:1.6}
 .competency-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:16px;margin-bottom:18px}.competency-stage{background:#172b49;color:white;border-radius:14px;padding:24px}.competency-stage h2{font-size:28px;margin:8px 0}.competency-stage p{color:#c6d4e8}.competency-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;background:#eaf1ff;border-radius:14px;padding:15px}.competency-summary div{display:grid;align-content:center;justify-items:center;text-align:center;gap:5px}.competency-summary strong{font-size:28px;color:#285fce}.competency-summary span{font-size:11px;color:#536987}.roadmap-focus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:18px}.confidence-chip{display:inline-block;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:750;background:#edf0f7;color:#53627a}.confidence-chip.comfortable,.confidence-chip.mastered{background:#dff5e9;color:#16744f}.confidence-chip.needs-practice{background:#fff0d5;color:#8a5b11}.confidence-chip.developing{background:#e4edff;color:#315da9}.confidence-chip.introduced{background:#eee9ff;color:#624bb0}.upcoming-list{list-style:none;padding:0;margin:0;display:grid;gap:5px}.upcoming-list button{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;width:100%;text-align:left;border:0;border-radius:8px;background:#f7f8fc;padding:8px;color:var(--ink)}.upcoming-list button span{display:grid;place-items:center;width:24px;height:24px;border-radius:6px;background:#e8edfb;color:#315da9;font-size:11px;font-weight:700}.upcoming-list button small{color:var(--muted);font-size:11px}.roadmap-panel{margin-bottom:18px}.roadmap-legend{font-size:11px;color:var(--muted);display:flex;gap:6px;align-items:center;flex-wrap:wrap}.legend-dot{width:9px;height:9px;border-radius:50%;background:#b9c5d8}.legend-dot.comfortable{background:#35a873}.legend-dot.practice{background:#e7a72f}.legend-dot.upcoming{background:#6e87c8}.roadmap-category{border-top:1px solid var(--line);padding:10px 0}.roadmap-category summary{display:flex;justify-content:space-between;cursor:pointer;padding:4px 2px}.roadmap-category summary span{color:var(--muted);font-size:12px}.roadmap-topics{display:grid;gap:5px;margin-top:8px}.roadmap-topic{display:grid;grid-template-columns:12px 1fr auto;gap:10px;align-items:center;text-align:left;width:100%;border:1px solid transparent;border-radius:8px;background:#f8f9fc;color:var(--ink);padding:9px}.roadmap-topic:hover,.roadmap-topic.selected{background:#eef3ff;border-color:#cbd9fa}.roadmap-status{width:9px;height:9px;border-radius:50%;background:#aeb9c9}.roadmap-topic.comfortable .roadmap-status,.roadmap-topic.mastered .roadmap-status{background:#35a873}.roadmap-topic.needs-practice .roadmap-status{background:#e7a72f}.roadmap-topic.developing .roadmap-status{background:#6e87c8}.roadmap-topic-copy strong,.roadmap-topic-copy small{display:block}.roadmap-topic-copy small{margin-top:3px;color:var(--muted);font-size:11px}.roadmap-evidence{font-size:11px;color:var(--muted);white-space:nowrap}.topic-detail{margin-bottom:18px;border-left:4px solid #6d5bd0}.evidence-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:15px 0}.evidence-strip span{background:#f5f6fb;border-radius:8px;padding:10px;font-size:11px;color:var(--muted)}.evidence-strip strong{display:block;color:var(--ink);font-size:14px;margin-bottom:4px}.competency-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.approach-evidence{display:grid;gap:7px}.approach-evidence span{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding:8px 0;font-size:13px}.approach-evidence b{color:#315da9}.revision-row{display:flex;justify-content:space-between;align-items:center;width:100%;background:#f8f9fc;border:1px solid transparent;border-radius:8px;padding:10px;text-align:left;color:var(--ink);margin-bottom:5px}.revision-row:hover{border-color:#cbd9fa}.revision-row small{color:var(--muted)}.analytics-details{margin-top:18px}.analytics-details summary{display:flex;justify-content:space-between;cursor:pointer}.analytics-details summary span{font-size:12px;color:var(--muted)}
 @media(max-width:850px){.competency-hero,.roadmap-focus,.competency-grid{grid-template-columns:1fr}.evidence-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.competency-summary{grid-template-columns:1fr}.evidence-strip{grid-template-columns:1fr}.roadmap-evidence{display:none}.analytics-details summary{display:grid;gap:6px}}
+
+// Phase 1: make the canonical topic state easy to notice without adding visual noise.
+.status-pill {display:inline-flex;align-items:center;gap:6px;width:max-content;border-radius:999px;padding:5px 10px;background:#eeeaff;color:#5444a8;font-size:11px;font-weight:750;letter-spacing:.02em}
+.status-pill::before {content:'●';font-size:9px;color:#7667d8}
+.topic-status-line {display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.topic-status-line > span:last-child {color:var(--muted);font-size:13px}
+.heading-actions {display:flex;align-items:center;gap:9px;flex-wrap:wrap;justify-content:flex-end}
+.lesson-focus .status-pill {margin:8px 0 9px;background:#e3f7ed;color:#187451}
+.lesson-focus .status-pill::before {color:#35a873}
+
+// Monochrome reading theme: black, white and neutral gray carry the interface;
+// purple remains only as the CodeYatra focus accent.
+:root {
+  --ink:#111111;
+  --paper:#f7f7f7;
+  --line:#dedede;
+  --muted:#626262;
+  --navy:#111111;
+  --blue:#111111;
+}
+body {background:#f7f7f7;color:#111}
+.masthead {background:#fff;color:#111;border-bottom:1px solid #d8d8d8;box-shadow:0 4px 18px #0000000b}
+.brand-icon {background:#111;color:#fff;box-shadow:none}
+.brand small,.header-actions button,.provider-status {color:#666}
+.header-actions button.active {background:#111;color:#fff}
+.header-actions button.new-button,.primary {background:#111;border-color:#111;color:#fff}
+.primary:hover:not(:disabled) {background:#333;border-color:#333}
+.sidebar {background:#fff;border-color:#dedede}
+.sidebar input {background:#fafafa;border-color:#d4d4d4;color:#111}
+.sidebar nav button {background:#fff;color:#222}
+.sidebar nav button:hover,.sidebar nav button.selected {background:#f0f0f0;border-color:#111;color:#111}
+.sidebar nav button.selected .nav-mark {background:#111;color:#fff}
+.nav-mark,.module-toggle,.sidebar nav .module-toggle {background:#f0f0f0;color:#111;border-color:#dedede}
+.folder-mark,.heading small,.mini-overline {color:#6d5bd0}
+.daily-plan {background:#f1f1f1;color:#222}
+.plan-bars span,.plan-bars span:nth-child(2),.plan-bars span:nth-child(3),.plan-bars span:nth-child(4) {background:#111}
+main {background:#f7f7f7}
+.panel {background:#fff;border-color:#dedede;box-shadow:0 5px 18px #00000009}
+.pill,.confidence-chip,.status-pill {background:#f0f0f0;color:#222;border:1px solid #d2d2d2}
+.lesson-tabs button.selected {border-color:#6d5bd0;color:#5a4ab7}
+.secondary {background:#fff;color:#111;border-color:#cfcfcf}
+.secondary:hover {background:#f0f0f0}
+.approaches button {background:#fff;color:#333;border-color:#d0d0d0}
+.approaches button.chosen {background:#111;color:#fff;border-color:#111}
+.filename {background:#111;color:#fff}
+.filename span {color:#bdbdbd}
+.editor,.reference {background:#111;color:#f5f5f5}
+.console,.expected {background:#f1f1f1;color:#111}
+.console-title {border-color:#dedede}
+.theory {border-left-color:#111}
+.visual,.worked-approaches {background:#fff;border-color:#dedede}
+.step,.step.process,.step.output,.step.warning {background:#f1f1f1;border-color:#d6d6d6;color:#111}
+.step h3,.step.process h3,.step.output h3,.step.warning h3 {color:#111}
+.value-chip {background:#fff;border:1px solid #dedede}
+.arrow {color:#777}
+.demo-code {background:#111;color:#fff}
+.demo-code .filename {background:#222}
+.demo-code button {background:#fff;color:#111}
+.takeaway,.next-practice {background:#f1f1f1;color:#222}
+.takeaway strong {color:#111}
+.hint,.alert,.pitfalls {background:#f1f1f1;border-color:#d4d4d4;color:#222}
+.schedule-tile,.schedule-tile.revision,.schedule-tile.learning,.schedule-tile.coding {background:#f1f1f1;color:#111}
+.mentor-hero {background:#111;box-shadow:0 12px 28px #0000001f}
+.hero-button {background:#fff;color:#111;border-color:#fff}
+.hero-secondary {color:#fff;border-color:#aaa}
+.daily-stage,.daily-stage.revision,.daily-stage.learning,.daily-stage.coding,.daily-stage.interview {background:#f1f1f1;color:#111;border-color:#d2d2d2}
+.daily-stage.active-stage {border-color:#111;box-shadow:0 0 0 2px #111}
+.hero-progress>div {background:#fff}
+.roadmap-topic,.upcoming-list button,.revision-row {background:#f5f5f5;border-color:#e1e1e1}
+.roadmap-topic:hover,.roadmap-topic.selected,.upcoming-list button:hover,.revision-row:hover {background:#ededed;border-color:#111}
+.roadmap-status,.roadmap-topic.comfortable .roadmap-status,.roadmap-topic.mastered .roadmap-status,.roadmap-topic.needs-practice .roadmap-status,.roadmap-topic.developing .roadmap-status {background:#111}
+.metrics div {background:#fff;border-color:#dedede}
+.metrics strong {color:#111}
+.study-library-banner,.manual-panel,.ux-panel {background:#f1f1f1;border-color:#d4d4d4;color:#222}
+.master-curriculum details,.roadmap-category {border-color:#dedede}
+.curriculum-topic-list button:hover,.curriculum-topic-list button.current-curriculum {background:#ededed;border-color:#111}
+.curriculum-order {background:#111;color:#fff}
+.mastery-badge,.difficulty-badge {background:#f1f1f1;color:#111}
