@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.angular/
+.env
+data/*.sqlite*
+
+# Personal learning history, local data and secrets
+data/history.json
+.env.*
+!.env.example
+.DS_Store
+
+# Private learner exports
+sevak-learning-progress-*.json
+codeyatra-learning-progress-*.json

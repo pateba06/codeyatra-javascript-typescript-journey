@@ -1,0 +1,9 @@
+{
+  "asOf": "Initial setup",
+  "currentLesson": "data-types",
+  "schedule": {"revision":10,"newLearning":15,"coding":25,"interview":10},
+  "milestones": ["Start with the fundamentals. Practice each topic independently before marking it mastered."],
+  "weaknesses": ["Use the code lab and review feedback to identify your revision priorities."],
+  "interviewQuestions": ["Explain primitive types versus objects.","What is the difference between let and const?","What are the return types of filter, map, find, some, every and reduce?","Explain implicit and explicit arrow function returns.","Why does numeric sort require a comparator?","What does shallow copy mean?","Describe an interface and a union type."],
+  "plan": ["JavaScript fundamentals","Array methods","Modern JavaScript","Functions and scope","TypeScript","Object-oriented programming","Asynchronous JavaScript","Advanced JavaScript and interview preparation"]
+}

@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "checkpointTopicId": "modern-spread",
+  "nextNewTopicId": "modern-rest",
+  "categories": [
+    {"id":"fundamentals","title":"JavaScript fundamentals","topics":[
+      {"id":"fund-variables","title":"Variables","order":1,"difficulty":"Basic","prerequisites":[],"lessonIds":["variables"]},
+      {"id":"fund-data-types","title":"Data types","order":2,"difficulty":"Basic","prerequisites":["fund-variables"],"lessonIds":["data-types"]},
+      {"id":"fund-type-conversion","title":"Type conversion","order":3,"difficulty":"Basic","prerequisites":["fund-data-types"],"lessonIds":[]},
+      {"id":"fund-operators","title":"Operators","order":4,"difficulty":"Basic","prerequisites":["fund-data-types"],"lessonIds":["operators","arithmetic","assignment","comparison","logical"]},
+      {"id":"fund-conditions","title":"Conditions","order":5,"difficulty":"Basic","prerequisites":["fund-operators"],"lessonIds":["conditions","ternary"]},
+      {"id":"fund-loops","title":"Loops","order":6,"difficulty":"Basic","prerequisites":["fund-conditions"],"lessonIds":["loops"]},
+      {"id":"fund-functions","title":"Functions","order":7,"difficulty":"Basic","prerequisites":["fund-loops"],"lessonIds":["functions"]},
+      {"id":"fund-arrays","title":"Arrays","order":8,"difficulty":"Basic","prerequisites":["fund-loops"],"lessonIds":["arrays"]},
+      {"id":"fund-objects","title":"Objects","order":9,"difficulty":"Basic","prerequisites":["fund-arrays"],"lessonIds":["objects"]}
+    ]},
+    {"id":"array-methods","title":"Array methods","topics":[
+      {"id":"arrays-push-pop","title":"push() and pop()","order":10,"difficulty":"Basic","prerequisites":["fund-arrays"],"lessonIds":["push-pop"]},
+      {"id":"arrays-shift-unshift","title":"shift() and unshift()","order":11,"difficulty":"Basic","prerequisites":["arrays-push-pop"],"lessonIds":[]},
+      {"id":"arrays-slice","title":"slice()","order":12,"difficulty":"Basic","prerequisites":["arrays-push-pop"],"lessonIds":[]},
+      {"id":"arrays-splice","title":"splice()","order":13,"difficulty":"Basic","prerequisites":["arrays-slice"],"lessonIds":[]},
+      {"id":"arrays-filter","title":"filter()","order":14,"difficulty":"Easy","prerequisites":["fund-functions"],"lessonIds":["filter"]},
+      {"id":"arrays-map","title":"map()","order":15,"difficulty":"Easy","prerequisites":["arrays-filter"],"lessonIds":["map"]},
+      {"id":"arrays-find","title":"find()","order":16,"difficulty":"Easy","prerequisites":["arrays-filter"],"lessonIds":["find"]},
+      {"id":"arrays-some","title":"some()","order":17,"difficulty":"Easy","prerequisites":["arrays-filter"],"lessonIds":["some"]},
+      {"id":"arrays-every","title":"every()","order":18,"difficulty":"Easy","prerequisites":["arrays-some"],"lessonIds":["every"]},
+      {"id":"arrays-reduce","title":"reduce()","order":19,"difficulty":"Easy","prerequisites":["arrays-map"],"lessonIds":["reduce"]},
+      {"id":"arrays-chaining","title":"Method chaining","order":20,"difficulty":"Easy","prerequisites":["arrays-filter","arrays-map"],"lessonIds":["chain","filter-reduce","stock-value"]},
+      {"id":"arrays-sort","title":"sort()","order":21,"difficulty":"Easy","prerequisites":["fund-arrays"],"lessonIds":["sort"]},
+      {"id":"arrays-foreach","title":"forEach()","order":22,"difficulty":"Easy","prerequisites":["arrays-map"],"lessonIds":[]},
+      {"id":"arrays-includes","title":"includes()","order":23,"difficulty":"Basic","prerequisites":["fund-arrays"],"lessonIds":[]},
+      {"id":"arrays-flat","title":"flat()","order":24,"difficulty":"Easy","prerequisites":["arrays-map"],"lessonIds":[]},
+      {"id":"arrays-flatmap","title":"flatMap()","order":25,"difficulty":"Medium","prerequisites":["arrays-flat"],"lessonIds":[]}
+    ]},
+    {"id":"modern-javascript","title":"Modern JavaScript","topics":[
+      {"id":"modern-spread","title":"Spread operator","order":26,"difficulty":"Easy","prerequisites":["fund-arrays","fund-objects"],"lessonIds":["spread"]},
+      {"id":"modern-rest","title":"Rest parameters","order":27,"difficulty":"Easy","prerequisites":["modern-spread","fund-functions"],"lessonIds":[]},
+      {"id":"modern-array-destructuring","title":"Array destructuring","order":28,"difficulty":"Easy","prerequisites":["modern-spread"],"lessonIds":[]},
+      {"id":"modern-object-destructuring","title":"Object destructuring","order":29,"difficulty":"Easy","prerequisites":["modern-spread"],"lessonIds":[]},
+      {"id":"modern-default-parameters","title":"Default parameters","order":30,"difficulty":"Easy","prerequisites":["fund-functions"],"lessonIds":[]},
+      {"id":"modern-template-literals","title":"Template literals","order":31,"difficulty":"Basic","prerequisites":["fund-variables"],"lessonIds":[]},
+      {"id":"modern-optional-chaining","title":"Optional chaining","order":32,"difficulty":"Easy","prerequisites":["fund-objects"],"lessonIds":[]},
+      {"id":"modern-nullish","title":"Nullish coalescing","order":33,"difficulty":"Easy","prerequisites":["modern-optional-chaining"],"lessonIds":[]}
+    ]},
+    {"id":"advanced-functions","title":"Advanced functions","topics":[
+      {"id":"functions-arrow","title":"Arrow functions","order":34,"difficulty":"Easy","prerequisites":["fund-functions"],"lessonIds":["implicit"]},
+      {"id":"functions-callbacks","title":"Callbacks","order":35,"difficulty":"Easy","prerequisites":["functions-arrow"],"lessonIds":[]},
+      {"id":"functions-higher-order","title":"Higher-order functions","order":36,"difficulty":"Medium","prerequisites":["functions-callbacks"],"lessonIds":[]},
+      {"id":"functions-scope","title":"Scope","order":37,"difficulty":"Easy","prerequisites":["fund-functions"],"lessonIds":[]},
+      {"id":"functions-hoisting","title":"Hoisting","order":38,"difficulty":"Medium","prerequisites":["functions-scope"],"lessonIds":[]},
+      {"id":"functions-closures","title":"Closures","order":39,"difficulty":"Medium","prerequisites":["functions-scope"],"lessonIds":[]},
+      {"id":"functions-this","title":"this keyword","order":40,"difficulty":"Medium","prerequisites":["functions-scope"],"lessonIds":[]},
+      {"id":"functions-call","title":"call()","order":41,"difficulty":"Medium","prerequisites":["functions-this"],"lessonIds":[]},
+      {"id":"functions-apply","title":"apply()","order":42,"difficulty":"Medium","prerequisites":["functions-call"],"lessonIds":[]},
+      {"id":"functions-bind","title":"bind()","order":43,"difficulty":"Medium","prerequisites":["functions-call"],"lessonIds":[]},
+      {"id":"functions-pure","title":"Pure functions","order":44,"difficulty":"Medium","prerequisites":["functions-higher-order"],"lessonIds":[]},
+      {"id":"functions-immutability","title":"Immutability","order":45,"difficulty":"Medium","prerequisites":["functions-pure","modern-spread"],"lessonIds":[]}
+    ]},
+    {"id":"typescript","title":"TypeScript","topics":[
+      {"id":"ts-interfaces","title":"Interfaces","order":46,"difficulty":"Easy","prerequisites":["fund-objects"],"lessonIds":["interfaces"]},
+      {"id":"ts-type-aliases","title":"Type aliases","order":47,"difficulty":"Easy","prerequisites":["ts-interfaces"],"lessonIds":[]},
+      {"id":"ts-inference","title":"Type inference","order":48,"difficulty":"Easy","prerequisites":["fund-data-types"],"lessonIds":[]},
+      {"id":"ts-unions","title":"Union types","order":49,"difficulty":"Easy","prerequisites":["ts-type-aliases"],"lessonIds":[]},
+      {"id":"ts-intersections","title":"Intersection types","order":50,"difficulty":"Medium","prerequisites":["ts-unions"],"lessonIds":[]},
+      {"id":"ts-literal-types","title":"Literal types","order":51,"difficulty":"Medium","prerequisites":["ts-unions"],"lessonIds":[]},
+      {"id":"ts-any","title":"any","order":52,"difficulty":"Easy","prerequisites":["ts-inference"],"lessonIds":[]},
+      {"id":"ts-unknown","title":"unknown","order":53,"difficulty":"Easy","prerequisites":["ts-any"],"lessonIds":[]},
+      {"id":"ts-never","title":"never","order":54,"difficulty":"Medium","prerequisites":["ts-unions"],"lessonIds":[]},
+      {"id":"ts-void","title":"void","order":55,"difficulty":"Easy","prerequisites":["ts-inference"],"lessonIds":[]},
+      {"id":"ts-narrowing","title":"Narrowing","order":56,"difficulty":"Easy","prerequisites":["ts-unions","ts-unknown"],"lessonIds":[]},
+      {"id":"ts-generics","title":"Generics","order":57,"difficulty":"Medium","prerequisites":["ts-interfaces","ts-unions"],"lessonIds":[]},
+      {"id":"ts-utility-types","title":"Utility types","order":58,"difficulty":"Medium","prerequisites":["ts-generics"],"lessonIds":[]},
+      {"id":"ts-enums","title":"Enums","order":59,"difficulty":"Medium","prerequisites":["ts-type-aliases"],"lessonIds":[]},
+      {"id":"ts-type-guards","title":"Type guards","order":60,"difficulty":"Medium","prerequisites":["ts-narrowing"],"lessonIds":[]}
+    ]},
+    {"id":"oop","title":"Object-oriented programming","topics":[
+      {"id":"oop-classes","title":"Classes","order":61,"difficulty":"Easy","prerequisites":["fund-objects"],"lessonIds":[]},
+      {"id":"oop-constructors","title":"Constructors","order":62,"difficulty":"Easy","prerequisites":["oop-classes"],"lessonIds":[]},
+      {"id":"oop-access","title":"Access modifiers","order":63,"difficulty":"Medium","prerequisites":["oop-constructors","ts-interfaces"],"lessonIds":[]},
+      {"id":"oop-encapsulation","title":"Encapsulation","order":64,"difficulty":"Medium","prerequisites":["oop-access"],"lessonIds":[]},
+      {"id":"oop-inheritance","title":"Inheritance","order":65,"difficulty":"Medium","prerequisites":["oop-classes"],"lessonIds":[]},
+      {"id":"oop-polymorphism","title":"Polymorphism","order":66,"difficulty":"Hard","prerequisites":["oop-inheritance"],"lessonIds":[]},
+      {"id":"oop-abstraction","title":"Abstraction","order":67,"difficulty":"Hard","prerequisites":["oop-polymorphism"],"lessonIds":[]},
+      {"id":"oop-composition","title":"Composition","order":68,"difficulty":"Medium","prerequisites":["oop-encapsulation"],"lessonIds":[]},
+      {"id":"oop-static","title":"Static members","order":69,"difficulty":"Medium","prerequisites":["oop-classes"],"lessonIds":[]},
+      {"id":"oop-solid","title":"SOLID principles","order":70,"difficulty":"Hard","prerequisites":["oop-abstraction","oop-composition"],"lessonIds":[]}
+    ]},
+    {"id":"async","title":"Asynchronous JavaScript","topics":[
+      {"id":"async-event-loop","title":"Event loop","order":71,"difficulty":"Medium","prerequisites":["fund-functions"],"lessonIds":[]},
+      {"id":"async-callbacks","title":"Asynchronous callbacks","order":72,"difficulty":"Easy","prerequisites":["functions-callbacks"],"lessonIds":[]},
+      {"id":"async-promises","title":"Promises","order":73,"difficulty":"Medium","prerequisites":["async-callbacks"],"lessonIds":[]},
+      {"id":"async-await","title":"async/await","order":74,"difficulty":"Medium","prerequisites":["async-promises"],"lessonIds":[]},
+      {"id":"async-errors","title":"Async error handling","order":75,"difficulty":"Medium","prerequisites":["async-await"],"lessonIds":[]},
+      {"id":"async-combinations","title":"Promise combinations","order":76,"difficulty":"Hard","prerequisites":["async-promises"],"lessonIds":[]},
+      {"id":"async-fetch","title":"Fetch API","order":77,"difficulty":"Medium","prerequisites":["async-await","async-errors"],"lessonIds":[]}
+    ]},
+    {"id":"advanced","title":"Advanced concepts","topics":[
+      {"id":"advanced-map","title":"Map","order":78,"difficulty":"Easy","prerequisites":["fund-objects"],"lessonIds":[]},
+      {"id":"advanced-set","title":"Set","order":79,"difficulty":"Easy","prerequisites":["fund-arrays"],"lessonIds":[]},
+      {"id":"advanced-modules","title":"Modules","order":80,"difficulty":"Medium","prerequisites":["modern-object-destructuring"],"lessonIds":[]},
+      {"id":"advanced-iterators","title":"Iterators","order":81,"difficulty":"Hard","prerequisites":["fund-loops"],"lessonIds":[]},
+      {"id":"advanced-generators","title":"Generators","order":82,"difficulty":"Hard","prerequisites":["advanced-iterators"],"lessonIds":[]},
+      {"id":"advanced-prototypes","title":"Prototypes","order":83,"difficulty":"Hard","prerequisites":["oop-classes"],"lessonIds":[]},
+      {"id":"advanced-memory","title":"Memory management","order":84,"difficulty":"Hard","prerequisites":["advanced-prototypes"],"lessonIds":[]},
+      {"id":"advanced-debounce","title":"Debouncing","order":85,"difficulty":"Medium","prerequisites":["async-event-loop"],"lessonIds":[]},
+      {"id":"advanced-throttle","title":"Throttling","order":86,"difficulty":"Medium","prerequisites":["advanced-debounce"],"lessonIds":[]},
+      {"id":"advanced-patterns","title":"Design patterns","order":87,"difficulty":"Hard","prerequisites":["oop-composition"],"lessonIds":[]},
+      {"id":"advanced-testing","title":"Testing","order":88,"difficulty":"Medium","prerequisites":["fund-functions"],"lessonIds":[]},
+      {"id":"advanced-debugging","title":"Debugging","order":89,"difficulty":"Medium","prerequisites":["advanced-testing"],"lessonIds":[]}
+    ]},
+    {"id":"platform-essentials","title":"JavaScript platform and professional essentials","topics":[
+      {"id":"platform-strings","title":"String methods","order":90,"difficulty":"Basic","prerequisites":["fund-data-types"],"lessonIds":[]},
+      {"id":"platform-regex","title":"Regular expressions","order":91,"difficulty":"Medium","prerequisites":["platform-strings"],"lessonIds":[]},
+      {"id":"platform-number-methods","title":"Number and Math methods","order":92,"difficulty":"Basic","prerequisites":["fund-data-types"],"lessonIds":[]},
+      {"id":"platform-bigint","title":"BigInt","order":93,"difficulty":"Medium","prerequisites":["platform-number-methods"],"lessonIds":[]},
+      {"id":"platform-date-objects","title":"Date objects","order":94,"difficulty":"Basic","prerequisites":["fund-objects"],"lessonIds":[]},
+      {"id":"platform-date-formatting","title":"Date formatting and Intl","order":95,"difficulty":"Easy","prerequisites":["platform-date-objects"],"lessonIds":[]},
+      {"id":"platform-json","title":"JSON serialization","order":96,"difficulty":"Basic","prerequisites":["fund-objects"],"lessonIds":[]},
+      {"id":"platform-errors","title":"Error objects and custom errors","order":97,"difficulty":"Medium","prerequisites":["fund-functions"],"lessonIds":[]},
+      {"id":"platform-dom-events","title":"DOM events and event delegation","order":98,"difficulty":"Medium","prerequisites":["fund-functions"],"lessonIds":[]},
+      {"id":"platform-web-storage","title":"Web storage","order":99,"difficulty":"Easy","prerequisites":["fund-objects"],"lessonIds":[]}
+    ]},
+    {"id":"advanced-typescript","title":"Advanced TypeScript","topics":[
+      {"id":"ts-keyof","title":"keyof and indexed access types","order":100,"difficulty":"Medium","prerequisites":["ts-interfaces","ts-unions"],"lessonIds":[]},
+      {"id":"ts-conditional","title":"Conditional types","order":101,"difficulty":"Hard","prerequisites":["ts-generics","ts-unions"],"lessonIds":[]},
+      {"id":"ts-mapped","title":"Mapped types","order":102,"difficulty":"Hard","prerequisites":["ts-utility-types","ts-keyof"],"lessonIds":[]},
+      {"id":"ts-template-literal","title":"Template literal types","order":103,"difficulty":"Medium","prerequisites":["ts-literal-types"],"lessonIds":[]},
+      {"id":"ts-assertions","title":"Type assertions and satisfies","order":104,"difficulty":"Medium","prerequisites":["ts-narrowing"],"lessonIds":[]},
+      {"id":"ts-declaration-files","title":"Declaration files","order":105,"difficulty":"Medium","prerequisites":["ts-interfaces","advanced-modules"],"lessonIds":[]},
+      {"id":"ts-tsconfig","title":"tsconfig and compiler options","order":106,"difficulty":"Medium","prerequisites":["ts-inference"],"lessonIds":[]},
+      {"id":"ts-module-resolution","title":"TypeScript modules and module resolution","order":107,"difficulty":"Hard","prerequisites":["ts-declaration-files","advanced-modules"],"lessonIds":[]},
+      {"id":"ts-decorators","title":"Decorators","order":108,"difficulty":"Hard","prerequisites":["oop-classes","ts-interfaces"],"lessonIds":[]},
+      {"id":"ts-async-types","title":"Typing promises and async functions","order":109,"difficulty":"Medium","prerequisites":["ts-generics","async-promises"],"lessonIds":[]}
+    ]},
+    {"id":"data-structures","title":"JavaScript data structures","topics":[
+      {"id":"advanced-weakmap","title":"WeakMap and WeakSet","order":110,"difficulty":"Hard","prerequisites":["advanced-map","advanced-set","advanced-memory"],"lessonIds":[]},
+      {"id":"advanced-typed-arrays","title":"Typed arrays and ArrayBuffer","order":111,"difficulty":"Hard","prerequisites":["fund-arrays","ts-interfaces"],"lessonIds":[]},
+      {"id":"advanced-queue-stack","title":"Stacks and queues with arrays","order":112,"difficulty":"Easy","prerequisites":["fund-arrays","arrays-push-pop"],"lessonIds":[]},
+      {"id":"advanced-object-keys","title":"Object.keys, values and entries","order":113,"difficulty":"Basic","prerequisites":["fund-objects"],"lessonIds":[]}
+    ]},
+    {"id":"coding-challenges","title":"Progressive coding challenges","topics":[
+      {"id":"challenge-progressive","title":"LeetCode-style challenges: Basic to Hard","order":999,"difficulty":"Progressive","prerequisites":["fund-arrays","fund-functions"],"lessonIds":[]}
+    ]}
+  ]
+}
